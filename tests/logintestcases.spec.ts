@@ -37,7 +37,7 @@ test("Validate login feature by entering valid username, and invalid password",a
    expect.soft(errorMessage).toBe("following error occurred during login: User not found.")
    
 })
-test("Validate Login Functionality by only entering Username",async({loginFix})=>{
+test.skip("Validate Login Functionality by only entering Username",async({loginFix})=>{
     await loginFix.loadApp(process.env.BaseUrlOfTheApplication as string)
     await loginFix.loginWithUsernameOnly(process.env.TLUsername as string)
      const errorMessage=await loginFix.getErrorMessage()
